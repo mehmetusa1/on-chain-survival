@@ -1,0 +1,413 @@
+/* ========================================
+   AI Tamagotchi — Keyframe Animations
+   ======================================== */
+
+/* ── Pet Animations ── */
+@keyframes petIdle {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    25% {
+        transform: translateY(-8px) rotate(-1deg);
+    }
+
+    75% {
+        transform: translateY(-4px) rotate(1deg);
+    }
+}
+
+@keyframes petHappyDance {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(0deg) scale(1);
+    }
+
+    10% {
+        transform: translateY(-20px) rotate(-8deg) scale(1.05);
+    }
+
+    20% {
+        transform: translateY(0) rotate(8deg) scale(1);
+    }
+
+    30% {
+        transform: translateY(-15px) rotate(-5deg) scale(1.03);
+    }
+
+    40% {
+        transform: translateY(0) rotate(5deg) scale(1);
+    }
+
+    50% {
+        transform: translateY(-20px) rotate(-8deg) scale(1.05);
+    }
+
+    60% {
+        transform: translateY(0) rotate(8deg) scale(1);
+    }
+
+    70% {
+        transform: translateY(-10px) rotate(-3deg) scale(1.02);
+    }
+
+    80% {
+        transform: translateY(0) rotate(0deg) scale(1);
+    }
+}
+
+@keyframes petSad {
+
+    0%,
+    100% {
+        transform: translateY(0) scale(1);
+    }
+
+    50% {
+        transform: translateY(3px) scale(0.97);
+    }
+}
+
+@keyframes petSleeping {
+
+    0%,
+    100% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: translateY(2px) scale(0.98);
+        opacity: 0.7;
+    }
+}
+
+@keyframes petWorking {
+
+    0%,
+    100% {
+        transform: translateX(0) rotate(0deg);
+    }
+
+    15% {
+        transform: translateX(-5px) rotate(-2deg);
+    }
+
+    30% {
+        transform: translateX(5px) rotate(2deg);
+    }
+
+    45% {
+        transform: translateX(-3px) rotate(-1deg);
+    }
+
+    60% {
+        transform: translateX(3px) rotate(1deg);
+    }
+
+    75% {
+        transform: translateX(-1px) rotate(0deg);
+    }
+}
+
+@keyframes petDead {
+
+    0%,
+    100% {
+        transform: rotate(0deg);
+        opacity: 0.4;
+    }
+
+    50% {
+        transform: rotate(5deg);
+        opacity: 0.3;
+    }
+}
+
+/* ── UI Animations ── */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ── Glow & Pulse ── */
+@keyframes pulseGlow {
+
+    0%,
+    100% {
+        box-shadow: 0 0 20px rgba(131, 110, 249, 0.2);
+    }
+
+    50% {
+        box-shadow: 0 0 40px rgba(131, 110, 249, 0.5), 0 0 80px rgba(131, 110, 249, 0.2);
+    }
+}
+
+@keyframes pulseRing {
+    0% {
+        transform: scale(0.8);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: scale(2);
+        opacity: 0;
+    }
+}
+
+@keyframes levelUpGlow {
+    0% {
+        box-shadow: 0 0 0 rgba(131, 110, 249, 0);
+    }
+
+    50% {
+        box-shadow: 0 0 60px rgba(131, 110, 249, 0.8), 0 0 120px rgba(131, 110, 249, 0.4);
+    }
+
+    100% {
+        box-shadow: 0 0 0 rgba(131, 110, 249, 0);
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -200% 0;
+    }
+
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes rotateHue {
+    0% {
+        filter: hue-rotate(0deg);
+    }
+
+    100% {
+        filter: hue-rotate(360deg);
+    }
+}
+
+@keyframes borderGlow {
+
+    0%,
+    100% {
+        border-color: rgba(131, 110, 249, 0.2);
+    }
+
+    50% {
+        border-color: rgba(131, 110, 249, 0.6);
+    }
+}
+
+/* ── Stat Bar ── */
+@keyframes statBarFill {
+    from {
+        width: 0;
+    }
+}
+
+@keyframes statBarPulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.7;
+    }
+}
+
+/* ── Speech Bubble ── */
+@keyframes bubbleIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.5) translateY(10px);
+    }
+
+    60% {
+        opacity: 1;
+        transform: scale(1.05) translateY(-2px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes bubbleOut {
+    from {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    to {
+        opacity: 0;
+        transform: scale(0.8) translateY(-10px);
+    }
+}
+
+/* ── Zzz sleeping ── */
+@keyframes zzzFloat {
+    0% {
+        opacity: 0;
+        transform: translate(0, 0) scale(0.5);
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(20px, -40px) scale(1.2);
+    }
+}
+
+/* ── Typing dots ── */
+@keyframes typingDot {
+
+    0%,
+    60%,
+    100% {
+        opacity: 0.3;
+        transform: translateY(0);
+    }
+
+    30% {
+        opacity: 1;
+        transform: translateY(-4px);
+    }
+}
+
+/* ── Spinner ── */
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ── Confetti ── */
+@keyframes confettiFall {
+    0% {
+        transform: translateY(-100vh) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(100vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+/* ── Background particles ── */
+@keyframes particleDrift {
+    0% {
+        transform: translate(0, 0);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    90% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translate(var(--drift-x, 100px), var(--drift-y, -200px));
+        opacity: 0;
+    }
+}
+
+/* ── Transaction confirm ── */
+@keyframes txConfirm {
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    50% {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}

@@ -1,0 +1,80 @@
+/* ========================================
+   AI Tamagotchi — Design System Variables
+   ======================================== */
+
+:root {
+  /* ── Monad Brand Colors ── */
+  --monad-purple: #836EF9;
+  --monad-purple-light: #A594FF;
+  --monad-purple-dark: #5B47CC;
+  --monad-purple-glow: rgba(131, 110, 249, 0.4);
+
+  /* ── Neon Accents ── */
+  --neon-green: #00FF88;
+  --neon-cyan: #00D4FF;
+  --neon-pink: #FF2D95;
+  --neon-orange: #FF6B35;
+  --neon-yellow: #FFD600;
+  --neon-red: #FF3B5C;
+
+  /* ── Backgrounds ── */
+  --bg-primary: #0A0B14;
+  --bg-secondary: #12131F;
+  --bg-tertiary: #1A1B2E;
+  --bg-card: rgba(26, 27, 46, 0.7);
+  --bg-card-hover: rgba(35, 36, 60, 0.8);
+  --bg-glass: rgba(255, 255, 255, 0.03);
+  --bg-glass-hover: rgba(255, 255, 255, 0.06);
+
+  /* ── Text ── */
+  --text-primary: #EEEDF5;
+  --text-secondary: #9B99B0;
+  --text-muted: #5C5A72;
+  --text-accent: var(--monad-purple-light);
+
+  /* ── Borders ── */
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-medium: rgba(255, 255, 255, 0.1);
+  --border-accent: rgba(131, 110, 249, 0.3);
+
+  /* ── Glassmorphism ── */
+  --glass-bg: rgba(18, 19, 31, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --glass-blur: blur(20px);
+
+  /* ── Typography ── */
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* ── Spacing ── */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+
+  /* ── Border Radius ── */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* ── Transitions ── */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-expo: cubic-bezier(0.87, 0, 0.13, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --duration-slow: 500ms;
+
+  /* ── Stat Colors ── */
+  --stat-energy: #FFD600;
+  --stat-happiness: #FF2D95;
+  --stat-hunger: #00FF88;
+  --stat-wealth: var(--monad-purple-light);
+}
